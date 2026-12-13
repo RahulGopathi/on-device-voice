@@ -4,7 +4,7 @@
 # MODELS (a folder with bundle/ and voice/ to use instead of downloading).
 set -euo pipefail
 cd "$(dirname "$0")"
-BRAIN_REPO=TODO-hf-user/AmphionLive-1.0-1.7B-MLX-8bit
+BRAIN_REPO=RahulGopathi09/AmphionLive-1.0-1.7B-MLX-8bit
 VOICE_REPO=mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-4bit
 VOICE_REV=08c72cad5e2fd0f41730c8bd1f28149585e46361
 

@@ -13,7 +13,6 @@ tags:
 - on-device
 - ios
 ---
-<!-- DRAFT. Not uploaded. TODO: repo ids and the GitHub link. -->
 
 # AmphionLive-1.0-1.7B-MLX-8bit
 
@@ -25,7 +24,7 @@ All model credit goes to AmphionTeam.
 ## Run it on an iPhone
 
 ```bash
-git clone TODO-github-link && cd on-device-voice
+git clone https://github.com/RahulGopathi/on-device-voice && cd on-device-voice
 ./run.sh amphionlive
 ```
 
@@ -41,7 +40,7 @@ Tested on an iPhone Air (12 GB): 5.0–5.3 GB of memory with the voice.
 | configs, prompts, licenses | copied from AmphionTeam's 4-bit bundle |
 
 The Thinker is re-quantized from [AmphionLive-1.0-1.7B](https://huggingface.co/AmphionLive/AmphionLive-1.0-1.7B) with
-AmphionTeam's own converter; 8-bit because their 4-bit drifted on the same inputs. [`make_8bit_bundle.sh`](TODO-github-link/blob/main/setups/amphionlive/tools/make_8bit_bundle.sh)
+AmphionTeam's own converter; 8-bit because their 4-bit drifted on the same inputs. [`make_8bit_bundle.sh`](https://github.com/RahulGopathi/on-device-voice/blob/main/setups/amphionlive/tools/make_8bit_bundle.sh)
 rebuilds this bundle exactly.
 
 ## License

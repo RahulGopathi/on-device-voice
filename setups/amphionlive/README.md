@@ -21,7 +21,7 @@ The first run downloads 4.5 GB. Use headphones to avoid echo.
 | Stage | Model | Precision |
 |---|---|---|
 | Ear | Nemotron-3.5-ASR-Streaming 0.6B | 8-bit |
-| Brain | AmphionLive-1.0 1.7B (Qwen3-1.7B + duplex heads) | 8-bit ([Hugging Face](TODO)) |
+| Brain | AmphionLive-1.0 1.7B (Qwen3-1.7B + duplex heads) | 8-bit ([Hugging Face](https://huggingface.co/RahulGopathi09/AmphionLive-1.0-1.7B-MLX-8bit)) |
 | Voice | [Qwen3-TTS 12Hz 0.6B CustomVoice](https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-4bit) | 4-bit |
 
 All three are ported to Swift / MLX and match AmphionTeam's Python reference.
